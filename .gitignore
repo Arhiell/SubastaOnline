@@ -1,0 +1,16 @@
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+env/
+ENV/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+backend/db.sqlite3
+backend/staticfiles/
+frontend/node_modules/
+.DS_Store
+Thumbs.db
+lista.text
